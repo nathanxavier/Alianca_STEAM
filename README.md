@@ -22,7 +22,7 @@ potencializada pela infraestrutura do Laboratório de Fabricação Digital (**FA
 
 ## 🎯 Objetivos Específicos
 - 🤝 **Parcerias Institucionais:** Estabelecer parcerias técnico-pedagógicas com escolas e instituições públicas, visando ao apoio na implantação de atividades de robótica e metodologias STEAM.
- 👩‍🏫 **Formação Continuada:** Realizar ações de formação continuada para estudantes e professores, abordando robótica educacional, automação, eletrônica e práticas interdisciplinares.
+- 👩‍🏫 **Formação Continuada:** Realizar ações de formação continuada para estudantes e professores, abordando robótica educacional, automação, eletrônica e práticas interdisciplinares.
 - 📚 **Materiais Didáticos e Técnicos:** Desenvolver e disponibilizar materiais didáticos, roteiros de atividades, manuais de uso dos kits de robótica e guias técnicos de apoio aos docentes.
 - 🧩 **Práticas Interdisciplinares:** Planejar e implementar atividades interdisciplinares que integrem conceitos de ciência, tecnologia, engenharia, artes e matemática no contexto escolar.
 - 🚀 **Eventos e Intercâmbio:** Organizar cursos, oficinas, mostras e eventos que promovam o intercâmbio de projetos, experiências e resultados entre as instituições participantes.
