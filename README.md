@@ -20,9 +20,23 @@ A iniciativa fundamenta-se na experiência acumulada pelo **Colégio Técnico da
 potencializada pela infraestrutura do Laboratório de Fabricação Digital (**FABTEC**) e pela participação contínua em eventos, competições e ações didáticas em robótica. Além do domínio tecnológico, a atuação docente no ensino médio técnico favorece a mediação pedagógica junto à educação básica, traduzindo conceitos complexos em práticas formativas acessíveis, contextualizadas e significativas para as escolas públicas.
 
 
-## 🎯 Objetivos Específicos
-- 🤝 **Parcerias Institucionais:** Estabelecer parcerias técnico-pedagógicas com escolas e instituições públicas, visando ao apoio na implantação de atividades de robótica e metodologias STEAM.
-- 👩‍🏫 **Formação Continuada:** Realizar ações de formação continuada para estudantes e professores, abordando robótica educacional, automação, eletrônica e práticas interdisciplinares.
-- 📚 **Materiais Didáticos e Técnicos:** Desenvolver e disponibilizar materiais didáticos, roteiros de atividades, manuais de uso dos kits de robótica e guias técnicos de apoio aos docentes.
-- 🧩 **Práticas Interdisciplinares:** Planejar e implementar atividades interdisciplinares que integrem conceitos de ciência, tecnologia, engenharia, artes e matemática no contexto escolar.
-- 🚀 **Eventos e Intercâmbio:** Organizar cursos, oficinas, mostras e eventos que promovam o intercâmbio de projetos, experiências e resultados entre as instituições participantes.
+## 🎯 Objetivos do Projeto
+```mermaid
+mindmap
+  root((<b>Aliança STEAM</b><br/>Robótica e<br/>Desenvolvimento Escolar))
+    📚 Ensino & Materiais
+      Sequências didáticas e experimentos
+      Manuais de kits e guias técnicos
+      Atividades STEAM alinhadas à BNCC
+    ⚙️ Tecnologia & FABTEC
+      Protótipos robóticos educativos
+      Capacitação em fabricação digital
+      Integração entre cursos técnicos
+    👩‍🏫 Formação & Eventos
+      Formação continuada docente/discente
+      Oficinas, minicursos e mostras
+      Produção técnica e repositórios
+    🤝 Parcerias & Competições
+      Parcerias com escolas públicas
+      Preparação: CoRA, FEBRACE, OBR e ROSI
+      Intercâmbio de experiências
