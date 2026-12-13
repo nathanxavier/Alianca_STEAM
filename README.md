@@ -26,20 +26,23 @@ potencializada pela infraestrutura do Laboratório de Fabricação Digital (**FA
 %%{init: {'mindmap': {'padding': 24, 'maxNodeWidth': 220}}}%%
 mindmap
   root((<b>ALIANÇA STEAM</b>))
-    <br/>📚 ENSINO & MATERIAIS<br/>
+    <b> 📚 ENSINO & MATERIAIS </b>
       Sequências didáticas e experimentos
       Manuais de kits e guias técnicos
       Atividades STEAM alinhadas à BNCC
-    <b>⚙️ TECNOLOGIA</b>
+    <b> ⚙️ TECNOLOGIA </b>
       Protótipos robóticos educativos
       Capacitação em fabricação digital
       Integração entre cursos técnicos
-    <br/><b>👩‍🏫 FORMAÇÃO E EVENTOS</b><br/>
+    <b> 👩‍🏫 FORMAÇÃO E EVENTOS </b>
       Formação continuada docente/discente
       Oficinas, minicursos e mostras
       Produção técnica e repositórios
-    🤝 PARCERIAS E COMPETIÇÕES
-      Parcerias com escolas públicas
-      Preparação: CoRA, FEBRACE, OBR e ROSI
-      Intercâmbio de experiências      Preparação: CoRA, FEBRACE, OBR e ROSI
-      Intercâmbio de experiências
+    <b> 🤝 PARCERIAS </b>
+      Parcerias técnico-pedagógicas com escolas públicas
+      Suporte na implantação de robótica e STEAM
+      Intercâmbio de experiências entre instituições
+    <b> 🏆 COMPETIÇÕES </b>
+      Preparação técnica estruturada
+      Participação na CoRA, FEBRACE, OBR e ROSI
+      Desenvolvimento contínuo de projetos competitivos
