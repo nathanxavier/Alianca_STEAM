@@ -21,22 +21,24 @@ potencializada pela infraestrutura do Laboratório de Fabricação Digital (**FA
 
 
 ## 🎯 Objetivos do Projeto
+
 ```mermaid
+%%{init: {'mindmap': {'padding': 24, 'maxNodeWidth': 220}}}%%
 mindmap
-  root((<b>Aliança STEAM</b><br/>Robótica e<br/>Desenvolvimento Escolar))
-    📚 Ensino & Materiais
+  root((<b>ALIANÇA STEAM</b><br/>ROBÓTICA E DESENVOLVIMENTO ESCOLAR))
+    <br/>📚 <b>Ensino & Materiais</b><br/>
       Sequências didáticas e experimentos
       Manuais de kits e guias técnicos
       Atividades STEAM alinhadas à BNCC
-    ⚙️ Tecnologia & FABTEC
+    <br/>⚙️ <b>Tecnologia & FABTEC</b><br/>
       Protótipos robóticos educativos
       Capacitação em fabricação digital
       Integração entre cursos técnicos
-    👩‍🏫 Formação & Eventos
+    <br/>👩‍🏫 <b>Formação & Eventos</b><br/>
       Formação continuada docente/discente
       Oficinas, minicursos e mostras
       Produção técnica e repositórios
-    🤝 Parcerias & Competições
+    <br/>🤝 <b>Parcerias & Competições</b><br/>
       Parcerias com escolas públicas
       Preparação: CoRA, FEBRACE, OBR e ROSI
       Intercâmbio de experiências
