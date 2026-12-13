@@ -23,7 +23,7 @@ potencializada pela infraestrutura do Laboratório de Fabricação Digital (**FA
 ## 🎯 Objetivos do Projeto
 
 ```mermaid
-%%{init: {'mindmap': {'padding': 24, 'maxNodeWidth': 220}}}%%
+%%{init: {'themeVariables': {'fontSize': '18px'}, 'mindmap': {'padding': 40}}}%%
 mindmap
   root((<b>ALIANÇA STEAM</b>))
     <b> 📚 ENSINO & MATERIAIS </b>
