@@ -1,4 +1,4 @@
-# 🤖 Robô Bípede Educacional (Modelo Otto / Zowi)
+# Robô Bípede Educacional (Modelo Otto / Zowi)
 
 ![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Arduino%20%7C%20Blocos-blue)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🎯 Objetivos Pedagógicos (STEAM & BNCC)
+## Objetivos Pedagógicos (STEAM & BNCC)
 
 Este projeto permite explorar de forma prática e interdisciplinar:
 * **Ciência & Física:** Centro de gravidade, equilíbrio dinâmico e movimento bípede.
@@ -19,7 +19,7 @@ Este projeto permite explorar de forma prática e interdisciplinar:
 
 ---
 
-## 🛠️ Lista de Materiais (BOM)
+## Lista de Materiais (BOM)
 
 | Quantidade | Componente | Especificação / Observação |
 | :---: | :--- | :--- |
@@ -30,7 +30,7 @@ Este projeto permite explorar de forma prática e interdisciplinar:
 
 ---
 
-## 🔌 Esquema de Ligação (Pinagem Padrão)
+## Esquema de Ligação (Pinagem Padrão)
 
 ```mermaid
 graph LR
